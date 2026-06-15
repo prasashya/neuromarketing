@@ -1,0 +1,355 @@
+{
+  "mode": "hybrid",
+  "n_jobs": 4,
+  "seed": 42,
+  "feature_dim": 8,
+  "feature_type": "ET_only",
+  "et_features": [
+    "hjorth_activity",
+    "hjorth_mobility",
+    "hjorth_complexity",
+    "n_fixations",
+    "mean_fixation_dur_ms",
+    "time_to_first_fixation_ms",
+    "total_fixation_time_ms",
+    "blink_rate"
+  ],
+  "subjects": [
+    {
+      "subject_id": "S01",
+      "success": true,
+      "n_valid": 87,
+      "n_buy": 12,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S03",
+      "success": true,
+      "n_valid": 114,
+      "n_buy": 15,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S02",
+      "success": true,
+      "n_valid": 112,
+      "n_buy": 15,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S05",
+      "success": true,
+      "n_valid": 112,
+      "n_buy": 8,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S07",
+      "success": true,
+      "n_valid": 86,
+      "n_buy": 12,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S09",
+      "success": true,
+      "n_valid": 98,
+      "n_buy": 19,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S08",
+      "success": true,
+      "n_valid": 131,
+      "n_buy": 13,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S06",
+      "success": true,
+      "n_valid": 139,
+      "n_buy": 23,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S10",
+      "success": true,
+      "n_valid": 93,
+      "n_buy": 16,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S12",
+      "success": true,
+      "n_valid": 118,
+      "n_buy": 20,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S14",
+      "success": true,
+      "n_valid": 99,
+      "n_buy": 9,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S16",
+      "success": true,
+      "n_valid": 110,
+      "n_buy": 18,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S13",
+      "success": true,
+      "n_valid": 112,
+      "n_buy": 29,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S17",
+      "success": true,
+      "n_valid": 90,
+      "n_buy": 21,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S15",
+      "success": true,
+      "n_valid": 132,
+      "n_buy": 28,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S21",
+      "success": true,
+      "n_valid": 110,
+      "n_buy": 23,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S20",
+      "success": true,
+      "n_valid": 128,
+      "n_buy": 15,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S18",
+      "success": true,
+      "n_valid": 134,
+      "n_buy": 19,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S19",
+      "success": true,
+      "n_valid": 141,
+      "n_buy": 12,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S22",
+      "success": true,
+      "n_valid": 94,
+      "n_buy": 21,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S25",
+      "success": true,
+      "n_valid": 130,
+      "n_buy": 7,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S24",
+      "success": true,
+      "n_valid": 139,
+      "n_buy": 18,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S26",
+      "success": true,
+      "n_valid": 90,
+      "n_buy": 32,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S23",
+      "success": true,
+      "n_valid": 144,
+      "n_buy": 21,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S27",
+      "success": true,
+      "n_valid": 81,
+      "n_buy": 10,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S28",
+      "success": true,
+      "n_valid": 100,
+      "n_buy": 16,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S29",
+      "success": true,
+      "n_valid": 109,
+      "n_buy": 14,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S30",
+      "success": true,
+      "n_valid": 94,
+      "n_buy": 20,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S31",
+      "success": true,
+      "n_valid": 94,
+      "n_buy": 25,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S33",
+      "success": true,
+      "n_valid": 96,
+      "n_buy": 21,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S32",
+      "success": true,
+      "n_valid": 137,
+      "n_buy": 17,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S35",
+      "success": true,
+      "n_valid": 130,
+      "n_buy": 17,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S36",
+      "success": true,
+      "n_valid": 111,
+      "n_buy": 14,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S34",
+      "success": true,
+      "n_valid": 133,
+      "n_buy": 22,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S39",
+      "success": true,
+      "n_valid": 110,
+      "n_buy": 13,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S37",
+      "success": true,
+      "n_valid": 142,
+      "n_buy": 22,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S38",
+      "success": true,
+      "n_valid": 136,
+      "n_buy": 27,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S40",
+      "success": true,
+      "n_valid": 106,
+      "n_buy": 17,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S41",
+      "success": true,
+      "n_valid": 106,
+      "n_buy": 12,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S43",
+      "success": true,
+      "n_valid": 82,
+      "n_buy": 16,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S44",
+      "success": true,
+      "n_valid": 120,
+      "n_buy": 16,
+      "feature_dim": 8,
+      "error": ""
+    },
+    {
+      "subject_id": "S42",
+      "success": true,
+      "n_valid": 133,
+      "n_buy": 19,
+      "feature_dim": 8,
+      "error": ""
+    }
+  ]
+}
